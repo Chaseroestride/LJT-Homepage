@@ -14,7 +14,7 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
-  - Advisor: Professor Junxian He
+  - Advisor: Professor Junxian He (PhD supervisor; previously advised me during undergraduate studies at SJTU)
   - The HKUST NLP Group is led by Professor Junxian He.
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024.
